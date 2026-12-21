@@ -224,14 +224,13 @@ Suggested screenshots:
 - Dashboard overview
 - Company tracking page
 - Interview practice journal
-- Authentication pages
-
-To add screenshots, place your images inside `docs/images/` and use Markdown:
+- Sign-in pages
 
 ```markdown
 ![Dashboard](docs/images/dashboard.png)
 ![Company Tracking](docs/images/companies.png)
 ![Practice Journal](docs/images/practice.png)
+![Sign-in pages](docs\images\Sign-in.png)
 ```
 
 ## 🎯 Application Walkthrough
