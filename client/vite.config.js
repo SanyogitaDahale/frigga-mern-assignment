@@ -6,7 +6,9 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      "/api": "http://localhost:5000",
+      // Use IPv4 explicitly so the proxy reaches the API consistently on
+      // Windows, where localhost may resolve to ::1 first.
+      "/api": "http://127.0.0.1:5000",
     },
   },
 });
